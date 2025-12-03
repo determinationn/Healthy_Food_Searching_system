@@ -1,0 +1,51 @@
+### searching route test 
+GET http://localhost:3003/api/searching/test HTTP/1.1
+
+
+### test POST
+POST  http://localhost:3003/api/searching/multisearching HTTP/1.1
+Content-Type: application/json
+
+{
+    "keypoint": "",
+    "id": "",
+    "start_date": {
+        "calendar": {
+            "identifier": "gregory"
+        },
+        "era": "AD",
+        "year": 1990,
+        "month": 1,
+        "day": 1
+    },
+    "end_date": {
+        "calendar": {
+            "identifier": "gregory"
+        },
+        "era": "AD",
+        "year": 2025,
+        "month": 12,
+        "day": 31
+    },
+    "applicant": "P1",
+    "certification": "",
+    "ingredient": "",
+    "benefit": "",
+    "orderBy": "score",
+    "orderDir": "desc",
+    "page": 1
+}
+
+### test searching/searchById
+Get  http://localhost:3003/api/searching/searchById/000001 HTTP/1.1
+
+### test searching/searchById
+POST   http://localhost:3003/api/searching/getCommentDataById HTTP/1.1
+Content-Type: application/json
+
+{
+    "hfId" : "000001"
+}
+
+
+

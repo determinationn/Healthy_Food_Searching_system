@@ -1,0 +1,25 @@
+// test server
+GET http://localhost:3003 HTTP/1.1
+
+
+### POST test
+
+POST https://natural-comic-fawn.ngrok-free.app HTTP/1.1
+Content-Type: application/json
+
+{
+    "name": "HF",
+    "age" : 22
+}
+
+### Prisma test
+GET https://natural-comic-fawn.ngrok-free.app/prisma HTTP/1.1
+
+
+
+
+
+### search setting route test 
+GET http://localhost:3003/api/searchsetting/test HTTP/1.1
+
+
